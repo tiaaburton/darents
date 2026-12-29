@@ -27,3 +27,13 @@ yarn-error.log*
 
 # Environment files (local configs)
 /.env.*
+
+# Xcode / Swift build output
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.swiftpm
+.build/
+Package.resolved

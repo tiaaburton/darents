@@ -7,10 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		890F2A202E75469500A2607B /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 890F2A1F2E75469500A2607B /* FeedView.swift */; };
-		890F2A222E7546C000A2607B /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 890F2A212E7546C000A2607B /* AuthView.swift */; };
+		484F2BE72F136A6900281C6A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BE62F136A6900281C6A /* Models.swift */; };
+		484F2BE92F136A7100281C6A /* AppleSignInDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BE82F136A7100281C6A /* AppleSignInDelegate.swift */; };
+		484F2BEB2F136A9200281C6A /* TrackingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BEA2F136A9200281C6A /* TrackingView.swift */; };
+		484F2BED2F136B3C00281C6A /* DarentsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BEC2F136B3C00281C6A /* DarentsApp.swift */; };
+		484F2BEF2F136B5A00281C6A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BEE2F136B5A00281C6A /* ContentView.swift */; };
+		D14439B61A117A092F7DB7D8 /* DataLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECB32B55D33552484014995 /* DataLayer.swift */; };
+		484F2BF12F136E8A00281C6A /* FIREBASE_SETUP.md in Resources */ = {isa = PBXBuildFile; fileRef = 484F2BF02F136E8A00281C6A /* FIREBASE_SETUP.md */; };
+		484F2BF52F1375C200281C6A /* ProfileManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BF42F1375C200281C6A /* ProfileManagementView.swift */; };
+		484F2BF72F13760B00281C6A /* HouseholdDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2BF62F13760B00281C6A /* HouseholdDetailView.swift */; };
+		484F2C012F13770600281C6A /* FIRESTORE_RULES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C002F13770600281C6A /* FIRESTORE_RULES.txt */; };
+		484F2C032F13774000281C6A /* ARCHITECTURE_DIAGRAM.md in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C022F13774000281C6A /* ARCHITECTURE_DIAGRAM.md */; };
+		484F2C1B2F13933F00281C6A /* FeedPost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C1A2F13933F00281C6A /* FeedPost.swift */; };
+		484F2C1D2F13934A00281C6A /* PostComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C1C2F13934A00281C6A /* PostComposerView.swift */; };
+		484F2C3F2F17637400281C6A /* FirebaseManager+Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C3E2F17637400281C6A /* FirebaseManager+Storage.swift */; };
+		484F2C432F1763C100281C6A /* SocialFeedFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C422F1763C100281C6A /* SocialFeedFeatures.swift */; };
+		484F2C4A2F17657200281C6A /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 484F2C492F17657200281C6A /* FirebaseStorage */; };
+		484F2C4C2F19FB0300281C6A /* FIREBASE_STORAGE_RULES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C4B2F19FB0300281C6A /* FIREBASE_STORAGE_RULES.txt */; };
+		484F2C6D2F1C58D400281C6A /* SocialFeedView 2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C6C2F1C58D400281C6A /* SocialFeedView 2.swift */; };
+		484F2C712F1C5EB900281C6A /* FIXES_SUMMARY.md in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C702F1C5EB900281C6A /* FIXES_SUMMARY.md */; };
+		484F2C732F1C671100281C6A /* DEBUGGING_LIKES_COMMENTS.md in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C722F1C671100281C6A /* DEBUGGING_LIKES_COMMENTS.md */; };
+		484F2C752F1C68A300281C6A /* FIX_LIKES_COMMENTS_NOW.md in Resources */ = {isa = PBXBuildFile; fileRef = 484F2C742F1C68A300281C6A /* FIX_LIKES_COMMENTS_NOW.md */; };
+		484F2C772F1C754F00281C6A /* PetsManagementView_New.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C762F1C754F00281C6A /* PetsManagementView_New.swift */; };
+		484F2C792F1C9FE200281C6A /* DarentsToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484F2C782F1C9FE200281C6A /* DarentsToast.swift */; };
+		48BEDC112EFA3E9F001060AC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 48BEDC102EFA3E9F001060AC /* GoogleService-Info.plist */; };
+		6F146B3DA86868281A341C71 /* Quicksand-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 26476040EC4CDD092E28ED69 /* Quicksand-Regular.ttf */; };
+		8FF16A59F4B13969916BAF84 /* Quicksand-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8F6BE9202802A43799297121 /* Quicksand-Medium.ttf */; };
+		6C1741B895C4B59C7E7F6F0A /* Quicksand-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E9516829FBABDB4ECBD4B343 /* Quicksand-SemiBold.ttf */; };
+		E1535B11009A8AAEA1AFE87C /* Quicksand-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5C2C96FC3BC26C3C270A035E /* Quicksand-Bold.ttf */; };
+		48BEDC132EFA3F05001060AC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48BEDC122EFA3F05001060AC /* Assets.xcassets */; };
 		890F2A242E7546E300A2607B /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 890F2A232E7546E300A2607B /* FirebaseManager.swift */; };
-		890F2A272E754CBC00A2607B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 890F2A262E754CBC00A2607B /* GoogleService-Info.plist */; };
 		890F2A2B2E7558AA00A2607B /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A2A2E7558AA00A2607B /* FirebaseAnalytics */; };
 		890F2A2D2E7558AA00A2607B /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A2C2E7558AA00A2607B /* FirebaseAppCheck */; };
 		890F2A2F2E7558AA00A2607B /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A2E2E7558AA00A2607B /* FirebaseAuth */; };
@@ -20,75 +46,10 @@
 		890F2A372E7558AA00A2607B /* FirebaseVertexAI-Preview in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A362E7558AA00A2607B /* FirebaseVertexAI-Preview */; };
 		890F2A3A2E7559E400A2607B /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A392E7559E400A2607B /* GoogleSignIn */; };
 		890F2A3C2E7559E400A2607B /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 890F2A3B2E7559E400A2607B /* GoogleSignInSwift */; };
-		8952AB942E161AAE0087107D /* DarentsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952AB932E161AAE0087107D /* DarentsApp.swift */; };
-		8952AB962E161AAE0087107D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952AB952E161AAE0087107D /* ContentView.swift */; };
-		8952AB9B2E161AB10087107D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8952AB9A2E161AB10087107D /* Preview Assets.xcassets */; };
 		8952ABA52E161AB10087107D /* DarentsAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABA42E161AB10087107D /* DarentsAppTests.swift */; };
+		B5190363C16F94EC02247223 /* DataLayerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6148274DBD3D3F151C1D9EB3 /* DataLayerTests.swift */; };
 		8952ABAF2E161AB10087107D /* DarentsAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABAE2E161AB10087107D /* DarentsAppUITests.swift */; };
 		8952ABB12E161AB10087107D /* DarentsAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABB02E161AB10087107D /* DarentsAppUITestsLaunchTests.swift */; };
-		8952ABBE2E1635040087107D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABBD2E1635040087107D /* SettingsView.swift */; };
-		8952ABC02E163C450087107D /* PetProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABBF2E163C450087107D /* PetProfileView.swift */; };
-		8952ABC22E16578E0087107D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABC12E16578E0087107D /* OnboardingView.swift */; };
-		8952ABC42E17AF440087107D /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8952ABC32E17AF440087107D /* ActivityView.swift */; };
-		89883D372E75F88600C5DA22 /* AllActivitiesListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE22E75F88500C5DA22 /* AllActivitiesListViewModel.swift */; };
-		89883D382E75F88600C5DA22 /* PetProfileListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE32E75F88500C5DA22 /* PetProfileListViewModel.swift */; };
-		89883D392E75F88600C5DA22 /* AddPetActivityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE42E75F88500C5DA22 /* AddPetActivityViewModel.swift */; };
-		89883D3A2E75F88600C5DA22 /* PetProfileDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE52E75F88500C5DA22 /* PetProfileDetailViewModel.swift */; };
-		89883D3B2E75F88600C5DA22 /* HouseholdListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE62E75F88500C5DA22 /* HouseholdListViewModel.swift */; };
-		89883D3C2E75F88600C5DA22 /* CreateHouseholdViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE72E75F88500C5DA22 /* CreateHouseholdViewModel.swift */; };
-		89883D3D2E75F88600C5DA22 /* EditPetProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE82E75F88500C5DA22 /* EditPetProfileViewModel.swift */; };
-		89883D3E2E75F88600C5DA22 /* AddPetProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CE92E75F88500C5DA22 /* AddPetProfileViewModel.swift */; };
-		89883D3F2E75F88600C5DA22 /* PetActivityTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CEA2E75F88500C5DA22 /* PetActivityTrackerApp.swift */; };
-		89883D402E75F88600C5DA22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89883CEB2E75F88500C5DA22 /* Assets.xcassets */; };
-		89883D412E75F88600C5DA22 /* Darent.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 89883CEC2E75F88500C5DA22 /* Darent.xcdatamodeld */; };
-		89883D422E75F88600C5DA22 /* PetActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CEF2E75F88500C5DA22 /* PetActivity.swift */; };
-		89883D432E75F88600C5DA22 /* Darent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF02E75F88500C5DA22 /* Darent.swift */; };
-		89883D442E75F88600C5DA22 /* PetProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF12E75F88500C5DA22 /* PetProfile.swift */; };
-		89883D452E75F88600C5DA22 /* Household.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF22E75F88500C5DA22 /* Household.swift */; };
-		89883D462E75F88600C5DA22 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89883CF42E75F88500C5DA22 /* Preview Assets.xcassets */; };
-		89883D472E75F88600C5DA22 /* PetProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF62E75F88500C5DA22 /* PetProfileDetailView.swift */; };
-		89883D482E75F88600C5DA22 /* AllActivitiesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF72E75F88500C5DA22 /* AllActivitiesListView.swift */; };
-		89883D492E75F88600C5DA22 /* AddPetProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF82E75F88500C5DA22 /* AddPetProfileView.swift */; };
-		89883D4A2E75F88600C5DA22 /* AddPetActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CF92E75F88500C5DA22 /* AddPetActivityView.swift */; };
-		89883D4B2E75F88600C5DA22 /* HouseholdListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CFB2E75F88500C5DA22 /* HouseholdListView.swift */; };
-		89883D4C2E75F88600C5DA22 /* CreateHouseholdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CFC2E75F88500C5DA22 /* CreateHouseholdView.swift */; };
-		89883D4D2E75F88600C5DA22 /* EditPetProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CFD2E75F88500C5DA22 /* EditPetProfileView.swift */; };
-		89883D4E2E75F88600C5DA22 /* DarentProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CFE2E75F88500C5DA22 /* DarentProfileView.swift */; };
-		89883D4F2E75F88600C5DA22 /* PetProfileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883CFF2E75F88500C5DA22 /* PetProfileListView.swift */; };
-		89883D502E75F88600C5DA22 /* AllActivitiesListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D022E75F88500C5DA22 /* AllActivitiesListViewModel.swift */; };
-		89883D512E75F88600C5DA22 /* PetProfileListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D032E75F88500C5DA22 /* PetProfileListViewModel.swift */; };
-		89883D522E75F88600C5DA22 /* AddPetActivityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D042E75F88500C5DA22 /* AddPetActivityViewModel.swift */; };
-		89883D532E75F88600C5DA22 /* PetProfileDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D052E75F88500C5DA22 /* PetProfileDetailViewModel.swift */; };
-		89883D542E75F88600C5DA22 /* HouseholdListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D062E75F88500C5DA22 /* HouseholdListViewModel.swift */; };
-		89883D552E75F88600C5DA22 /* CreateHouseholdViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D072E75F88500C5DA22 /* CreateHouseholdViewModel.swift */; };
-		89883D562E75F88600C5DA22 /* EditPetProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D082E75F88500C5DA22 /* EditPetProfileViewModel.swift */; };
-		89883D572E75F88600C5DA22 /* AddPetProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D092E75F88500C5DA22 /* AddPetProfileViewModel.swift */; };
-		89883D582E75F88600C5DA22 /* PetActivityTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D0A2E75F88500C5DA22 /* PetActivityTrackerApp.swift */; };
-		89883D592E75F88600C5DA22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89883D0B2E75F88500C5DA22 /* Assets.xcassets */; };
-		89883D5A2E75F88600C5DA22 /* PetActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D0D2E75F88500C5DA22 /* PetActivity.swift */; };
-		89883D5B2E75F88600C5DA22 /* Darent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D0E2E75F88500C5DA22 /* Darent.swift */; };
-		89883D5C2E75F88600C5DA22 /* PetProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D0F2E75F88500C5DA22 /* PetProfile.swift */; };
-		89883D5D2E75F88600C5DA22 /* Household.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D102E75F88500C5DA22 /* Household.swift */; };
-		89883D5E2E75F88600C5DA22 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89883D122E75F88500C5DA22 /* Preview Assets.xcassets */; };
-		89883D5F2E75F88600C5DA22 /* PetProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D142E75F88500C5DA22 /* PetProfileDetailView.swift */; };
-		89883D602E75F88600C5DA22 /* AllActivitiesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D152E75F88500C5DA22 /* AllActivitiesListView.swift */; };
-		89883D612E75F88600C5DA22 /* AddPetProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D162E75F88500C5DA22 /* AddPetProfileView.swift */; };
-		89883D622E75F88600C5DA22 /* AddPetActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D172E75F88500C5DA22 /* AddPetActivityView.swift */; };
-		89883D632E75F88600C5DA22 /* HouseholdListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D192E75F88500C5DA22 /* HouseholdListView.swift */; };
-		89883D642E75F88600C5DA22 /* CreateHouseholdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D1A2E75F88500C5DA22 /* CreateHouseholdView.swift */; };
-		89883D652E75F88600C5DA22 /* EditPetProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D1B2E75F88500C5DA22 /* EditPetProfileView.swift */; };
-		89883D662E75F88600C5DA22 /* DarentProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D1C2E75F88500C5DA22 /* DarentProfileView.swift */; };
-		89883D672E75F88600C5DA22 /* PetProfileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D1D2E75F88500C5DA22 /* PetProfileListView.swift */; };
-		89883D682E75F88600C5DA22 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D1E2E75F88500C5DA22 /* ContentView.swift */; };
-		89883D692E75F88600C5DA22 /* FirebaseServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D202E75F88500C5DA22 /* FirebaseServiceProtocol.swift */; };
-		89883D6A2E75F88600C5DA22 /* FirestoreRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D212E75F88500C5DA22 /* FirestoreRepository.swift */; };
-		89883D6B2E75F88600C5DA22 /* GoogleSignInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D222E75F88500C5DA22 /* GoogleSignInService.swift */; };
-		89883D6C2E75F88600C5DA22 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D232E75F88500C5DA22 /* FirebaseService.swift */; };
-		89883D6D2E75F88600C5DA22 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D242E75F88500C5DA22 /* ContentView.swift */; };
-		89883D6E2E75F88600C5DA22 /* FirebaseServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D262E75F88500C5DA22 /* FirebaseServiceProtocol.swift */; };
-		89883D6F2E75F88600C5DA22 /* FirestoreRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D272E75F88500C5DA22 /* FirestoreRepository.swift */; };
-		89883D702E75F88600C5DA22 /* GoogleSignInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D282E75F88500C5DA22 /* GoogleSignInService.swift */; };
-		89883D712E75F88600C5DA22 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89883D292E75F88500C5DA22 /* FirebaseService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -109,82 +70,44 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		890F2A1F2E75469500A2607B /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
-		890F2A212E7546C000A2607B /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		484F2BE62F136A6900281C6A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		484F2BE82F136A7100281C6A /* AppleSignInDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInDelegate.swift; sourceTree = "<group>"; };
+		484F2BEA2F136A9200281C6A /* TrackingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingView.swift; sourceTree = "<group>"; };
+		484F2BEC2F136B3C00281C6A /* DarentsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsApp.swift; sourceTree = "<group>"; };
+		484F2BEE2F136B5A00281C6A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2ECB32B55D33552484014995 /* DataLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataLayer.swift; sourceTree = "<group>"; };
+		484F2BF02F136E8A00281C6A /* FIREBASE_SETUP.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FIREBASE_SETUP.md; sourceTree = "<group>"; };
+		484F2BF42F1375C200281C6A /* ProfileManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManagementView.swift; sourceTree = "<group>"; };
+		484F2BF62F13760B00281C6A /* HouseholdDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdDetailView.swift; sourceTree = "<group>"; };
+		484F2C002F13770600281C6A /* FIRESTORE_RULES.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = FIRESTORE_RULES.txt; sourceTree = "<group>"; };
+		484F2C022F13774000281C6A /* ARCHITECTURE_DIAGRAM.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ARCHITECTURE_DIAGRAM.md; sourceTree = "<group>"; };
+		484F2C1A2F13933F00281C6A /* FeedPost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPost.swift; sourceTree = "<group>"; };
+		484F2C1C2F13934A00281C6A /* PostComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostComposerView.swift; sourceTree = "<group>"; };
+		484F2C3E2F17637400281C6A /* FirebaseManager+Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FirebaseManager+Storage.swift"; sourceTree = "<group>"; };
+		484F2C422F1763C100281C6A /* SocialFeedFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialFeedFeatures.swift; sourceTree = "<group>"; };
+		484F2C4B2F19FB0300281C6A /* FIREBASE_STORAGE_RULES.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = FIREBASE_STORAGE_RULES.txt; sourceTree = "<group>"; };
+		484F2C5F2F1A15A200281C6A /* FRIEND_SYSTEM_GUIDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FRIEND_SYSTEM_GUIDE.md; sourceTree = "<group>"; };
+		484F2C612F1B45F100281C6A /* DESIGN_OVERHAUL.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DESIGN_OVERHAUL.md; sourceTree = "<group>"; };
+		484F2C6C2F1C58D400281C6A /* SocialFeedView 2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SocialFeedView 2.swift"; sourceTree = "<group>"; };
+		484F2C702F1C5EB900281C6A /* FIXES_SUMMARY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FIXES_SUMMARY.md; sourceTree = "<group>"; };
+		484F2C722F1C671100281C6A /* DEBUGGING_LIKES_COMMENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DEBUGGING_LIKES_COMMENTS.md; sourceTree = "<group>"; };
+		484F2C742F1C68A300281C6A /* FIX_LIKES_COMMENTS_NOW.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = FIX_LIKES_COMMENTS_NOW.md; sourceTree = "<group>"; };
+		484F2C762F1C754F00281C6A /* PetsManagementView_New.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsManagementView_New.swift; sourceTree = "<group>"; };
+		484F2C782F1C9FE200281C6A /* DarentsToast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsToast.swift; sourceTree = "<group>"; };
+		48BEDC102EFA3E9F001060AC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		26476040EC4CDD092E28ED69 /* Quicksand-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Quicksand-Regular.ttf"; sourceTree = "<group>"; };
+		8F6BE9202802A43799297121 /* Quicksand-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Quicksand-Medium.ttf"; sourceTree = "<group>"; };
+		E9516829FBABDB4ECBD4B343 /* Quicksand-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Quicksand-SemiBold.ttf"; sourceTree = "<group>"; };
+		5C2C96FC3BC26C3C270A035E /* Quicksand-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Fonts/Quicksand-Bold.ttf"; sourceTree = "<group>"; };
+		48BEDC122EFA3F05001060AC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		890F2A232E7546E300A2607B /* FirebaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseManager.swift; sourceTree = "<group>"; };
-		890F2A262E754CBC00A2607B /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		8952AB902E161AAE0087107D /* DarentsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DarentsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8952AB932E161AAE0087107D /* DarentsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsApp.swift; sourceTree = "<group>"; };
-		8952AB952E161AAE0087107D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		8952AB9A2E161AB10087107D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		8952ABA02E161AB10087107D /* DarentsAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DarentsAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8952ABA42E161AB10087107D /* DarentsAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsAppTests.swift; sourceTree = "<group>"; };
+		6148274DBD3D3F151C1D9EB3 /* DataLayerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataLayerTests.swift; sourceTree = "<group>"; };
 		8952ABAA2E161AB10087107D /* DarentsAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DarentsAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8952ABAE2E161AB10087107D /* DarentsAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsAppUITests.swift; sourceTree = "<group>"; };
 		8952ABB02E161AB10087107D /* DarentsAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DarentsAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		8952ABBD2E1635040087107D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		8952ABBF2E163C450087107D /* PetProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetProfileView.swift; sourceTree = "<group>"; };
-		8952ABC12E16578E0087107D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
-		8952ABC32E17AF440087107D /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
-		89883CE22E75F88500C5DA22 /* AllActivitiesListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AllActivitiesListViewModel.swift; sourceTree = "<group>"; };
-		89883CE32E75F88500C5DA22 /* PetProfileListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileListViewModel.swift; sourceTree = "<group>"; };
-		89883CE42E75F88500C5DA22 /* AddPetActivityViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetActivityViewModel.swift; sourceTree = "<group>"; };
-		89883CE52E75F88500C5DA22 /* PetProfileDetailViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileDetailViewModel.swift; sourceTree = "<group>"; };
-		89883CE62E75F88500C5DA22 /* HouseholdListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HouseholdListViewModel.swift; sourceTree = "<group>"; };
-		89883CE72E75F88500C5DA22 /* CreateHouseholdViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateHouseholdViewModel.swift; sourceTree = "<group>"; };
-		89883CE82E75F88500C5DA22 /* EditPetProfileViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditPetProfileViewModel.swift; sourceTree = "<group>"; };
-		89883CE92E75F88500C5DA22 /* AddPetProfileViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetProfileViewModel.swift; sourceTree = "<group>"; };
-		89883CEA2E75F88500C5DA22 /* PetActivityTrackerApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetActivityTrackerApp.swift; sourceTree = "<group>"; };
-		89883CEB2E75F88500C5DA22 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		89883CED2E75F88500C5DA22 /* Darent.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Darent.xcdatamodel; sourceTree = "<group>"; };
-		89883CEF2E75F88500C5DA22 /* PetActivity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetActivity.swift; sourceTree = "<group>"; };
-		89883CF02E75F88500C5DA22 /* Darent.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Darent.swift; sourceTree = "<group>"; };
-		89883CF12E75F88500C5DA22 /* PetProfile.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfile.swift; sourceTree = "<group>"; };
-		89883CF22E75F88500C5DA22 /* Household.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Household.swift; sourceTree = "<group>"; };
-		89883CF42E75F88500C5DA22 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		89883CF62E75F88500C5DA22 /* PetProfileDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileDetailView.swift; sourceTree = "<group>"; };
-		89883CF72E75F88500C5DA22 /* AllActivitiesListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AllActivitiesListView.swift; sourceTree = "<group>"; };
-		89883CF82E75F88500C5DA22 /* AddPetProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetProfileView.swift; sourceTree = "<group>"; };
-		89883CF92E75F88500C5DA22 /* AddPetActivityView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetActivityView.swift; sourceTree = "<group>"; };
-		89883CFB2E75F88500C5DA22 /* HouseholdListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HouseholdListView.swift; sourceTree = "<group>"; };
-		89883CFC2E75F88500C5DA22 /* CreateHouseholdView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateHouseholdView.swift; sourceTree = "<group>"; };
-		89883CFD2E75F88500C5DA22 /* EditPetProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditPetProfileView.swift; sourceTree = "<group>"; };
-		89883CFE2E75F88500C5DA22 /* DarentProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DarentProfileView.swift; sourceTree = "<group>"; };
-		89883CFF2E75F88500C5DA22 /* PetProfileListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileListView.swift; sourceTree = "<group>"; };
-		89883D022E75F88500C5DA22 /* AllActivitiesListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AllActivitiesListViewModel.swift; sourceTree = "<group>"; };
-		89883D032E75F88500C5DA22 /* PetProfileListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileListViewModel.swift; sourceTree = "<group>"; };
-		89883D042E75F88500C5DA22 /* AddPetActivityViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetActivityViewModel.swift; sourceTree = "<group>"; };
-		89883D052E75F88500C5DA22 /* PetProfileDetailViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileDetailViewModel.swift; sourceTree = "<group>"; };
-		89883D062E75F88500C5DA22 /* HouseholdListViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HouseholdListViewModel.swift; sourceTree = "<group>"; };
-		89883D072E75F88500C5DA22 /* CreateHouseholdViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateHouseholdViewModel.swift; sourceTree = "<group>"; };
-		89883D082E75F88500C5DA22 /* EditPetProfileViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditPetProfileViewModel.swift; sourceTree = "<group>"; };
-		89883D092E75F88500C5DA22 /* AddPetProfileViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetProfileViewModel.swift; sourceTree = "<group>"; };
-		89883D0A2E75F88500C5DA22 /* PetActivityTrackerApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetActivityTrackerApp.swift; sourceTree = "<group>"; };
-		89883D0B2E75F88500C5DA22 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		89883D0D2E75F88500C5DA22 /* PetActivity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetActivity.swift; sourceTree = "<group>"; };
-		89883D0E2E75F88500C5DA22 /* Darent.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Darent.swift; sourceTree = "<group>"; };
-		89883D0F2E75F88500C5DA22 /* PetProfile.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfile.swift; sourceTree = "<group>"; };
-		89883D102E75F88500C5DA22 /* Household.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Household.swift; sourceTree = "<group>"; };
-		89883D122E75F88500C5DA22 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		89883D142E75F88500C5DA22 /* PetProfileDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileDetailView.swift; sourceTree = "<group>"; };
-		89883D152E75F88500C5DA22 /* AllActivitiesListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AllActivitiesListView.swift; sourceTree = "<group>"; };
-		89883D162E75F88500C5DA22 /* AddPetProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetProfileView.swift; sourceTree = "<group>"; };
-		89883D172E75F88500C5DA22 /* AddPetActivityView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddPetActivityView.swift; sourceTree = "<group>"; };
-		89883D192E75F88500C5DA22 /* HouseholdListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HouseholdListView.swift; sourceTree = "<group>"; };
-		89883D1A2E75F88500C5DA22 /* CreateHouseholdView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreateHouseholdView.swift; sourceTree = "<group>"; };
-		89883D1B2E75F88500C5DA22 /* EditPetProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EditPetProfileView.swift; sourceTree = "<group>"; };
-		89883D1C2E75F88500C5DA22 /* DarentProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DarentProfileView.swift; sourceTree = "<group>"; };
-		89883D1D2E75F88500C5DA22 /* PetProfileListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PetProfileListView.swift; sourceTree = "<group>"; };
-		89883D1E2E75F88500C5DA22 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		89883D202E75F88500C5DA22 /* FirebaseServiceProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirebaseServiceProtocol.swift; sourceTree = "<group>"; };
-		89883D212E75F88500C5DA22 /* FirestoreRepository.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirestoreRepository.swift; sourceTree = "<group>"; };
-		89883D222E75F88500C5DA22 /* GoogleSignInService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GoogleSignInService.swift; sourceTree = "<group>"; };
-		89883D232E75F88500C5DA22 /* FirebaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
-		89883D242E75F88500C5DA22 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		89883D262E75F88500C5DA22 /* FirebaseServiceProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirebaseServiceProtocol.swift; sourceTree = "<group>"; };
-		89883D272E75F88500C5DA22 /* FirestoreRepository.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirestoreRepository.swift; sourceTree = "<group>"; };
-		89883D282E75F88500C5DA22 /* GoogleSignInService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GoogleSignInService.swift; sourceTree = "<group>"; };
-		89883D292E75F88500C5DA22 /* FirebaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -195,6 +118,7 @@
 				890F2A3C2E7559E400A2607B /* GoogleSignInSwift in Frameworks */,
 				890F2A332E7558AA00A2607B /* FirebaseFirestoreSwift in Frameworks */,
 				890F2A3A2E7559E400A2607B /* GoogleSignIn in Frameworks */,
+				484F2C4A2F17657200281C6A /* FirebaseStorage in Frameworks */,
 				890F2A2D2E7558AA00A2607B /* FirebaseAppCheck in Frameworks */,
 				890F2A312E7558AA00A2607B /* FirebaseFirestore in Frameworks */,
 				890F2A372E7558AA00A2607B /* FirebaseVertexAI-Preview in Frameworks */,
@@ -221,13 +145,23 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		484F2C482F17657200281C6A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		8952AB872E161AAE0087107D = {
 			isa = PBXGroup;
 			children = (
 				8952AB922E161AAE0087107D /* DarentsApp */,
 				8952ABA32E161AB10087107D /* DarentsAppTests */,
 				8952ABAD2E161AB10087107D /* DarentsAppUITests */,
+				484F2C482F17657200281C6A /* Frameworks */,
 				8952AB912E161AAE0087107D /* Products */,
+				484F2C5F2F1A15A200281C6A /* FRIEND_SYSTEM_GUIDE.md */,
+				484F2C612F1B45F100281C6A /* DESIGN_OVERHAUL.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -244,19 +178,36 @@
 		8952AB922E161AAE0087107D /* DarentsApp */ = {
 			isa = PBXGroup;
 			children = (
-				89883CE02E75F88500C5DA22 /* PetActivityTracker */,
-				890F2A262E754CBC00A2607B /* GoogleService-Info.plist */,
-				8952AB932E161AAE0087107D /* DarentsApp.swift */,
-				8952AB952E161AAE0087107D /* ContentView.swift */,
-				8952ABC32E17AF440087107D /* ActivityView.swift */,
-				8952ABC12E16578E0087107D /* OnboardingView.swift */,
-				8952ABBF2E163C450087107D /* PetProfileView.swift */,
-				8952ABBD2E1635040087107D /* SettingsView.swift */,
-				89883CEB2E75F88500C5DA22 /* Assets.xcassets */,
 				8952AB992E161AB10087107D /* Preview Content */,
-				890F2A1F2E75469500A2607B /* FeedView.swift */,
-				890F2A212E7546C000A2607B /* AuthView.swift */,
+				48BEDC122EFA3F05001060AC /* Assets.xcassets */,
 				890F2A232E7546E300A2607B /* FirebaseManager.swift */,
+				48BEDC102EFA3E9F001060AC /* GoogleService-Info.plist */,
+				26476040EC4CDD092E28ED69 /* Quicksand-Regular.ttf */,
+				8F6BE9202802A43799297121 /* Quicksand-Medium.ttf */,
+				E9516829FBABDB4ECBD4B343 /* Quicksand-SemiBold.ttf */,
+				5C2C96FC3BC26C3C270A035E /* Quicksand-Bold.ttf */,
+				484F2BE62F136A6900281C6A /* Models.swift */,
+				484F2BE82F136A7100281C6A /* AppleSignInDelegate.swift */,
+				484F2BEA2F136A9200281C6A /* TrackingView.swift */,
+				484F2BEC2F136B3C00281C6A /* DarentsApp.swift */,
+				484F2BEE2F136B5A00281C6A /* ContentView.swift */,
+				2ECB32B55D33552484014995 /* DataLayer.swift */,
+				484F2BF42F1375C200281C6A /* ProfileManagementView.swift */,
+				484F2BF62F13760B00281C6A /* HouseholdDetailView.swift */,
+				484F2C1A2F13933F00281C6A /* FeedPost.swift */,
+				484F2C1C2F13934A00281C6A /* PostComposerView.swift */,
+				484F2C3E2F17637400281C6A /* FirebaseManager+Storage.swift */,
+				484F2C422F1763C100281C6A /* SocialFeedFeatures.swift */,
+				484F2BF02F136E8A00281C6A /* FIREBASE_SETUP.md */,
+				484F2C002F13770600281C6A /* FIRESTORE_RULES.txt */,
+				484F2C022F13774000281C6A /* ARCHITECTURE_DIAGRAM.md */,
+				484F2C4B2F19FB0300281C6A /* FIREBASE_STORAGE_RULES.txt */,
+				484F2C6C2F1C58D400281C6A /* SocialFeedView 2.swift */,
+				484F2C702F1C5EB900281C6A /* FIXES_SUMMARY.md */,
+				484F2C722F1C671100281C6A /* DEBUGGING_LIKES_COMMENTS.md */,
+				484F2C742F1C68A300281C6A /* FIX_LIKES_COMMENTS_NOW.md */,
+				484F2C762F1C754F00281C6A /* PetsManagementView_New.swift */,
+				484F2C782F1C9FE200281C6A /* DarentsToast.swift */,
 			);
 			path = DarentsApp;
 			sourceTree = "<group>";
@@ -264,7 +215,6 @@
 		8952AB992E161AB10087107D /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				8952AB9A2E161AB10087107D /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
@@ -273,6 +223,7 @@
 			isa = PBXGroup;
 			children = (
 				8952ABA42E161AB10087107D /* DarentsAppTests.swift */,
+				6148274DBD3D3F151C1D9EB3 /* DataLayerTests.swift */,
 			);
 			path = DarentsAppTests;
 			sourceTree = "<group>";
@@ -284,175 +235,6 @@
 				8952ABB02E161AB10087107D /* DarentsAppUITestsLaunchTests.swift */,
 			);
 			path = DarentsAppUITests;
-			sourceTree = "<group>";
-		};
-		89883CE02E75F88500C5DA22 /* PetActivityTracker */ = {
-			isa = PBXGroup;
-			children = (
-				89883CE12E75F88500C5DA22 /* ViewModels */,
-				89883CEA2E75F88500C5DA22 /* PetActivityTrackerApp.swift */,
-				89883CEC2E75F88500C5DA22 /* Darent.xcdatamodeld */,
-				89883CEE2E75F88500C5DA22 /* Models */,
-				89883CF32E75F88500C5DA22 /* Preview Content */,
-				89883CF52E75F88500C5DA22 /* Views */,
-				89883D002E75F88500C5DA22 /* PetActivityTracker */,
-				89883D242E75F88500C5DA22 /* ContentView.swift */,
-				89883D252E75F88500C5DA22 /* Services */,
-			);
-			path = PetActivityTracker;
-			sourceTree = "<group>";
-		};
-		89883CE12E75F88500C5DA22 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				89883CE22E75F88500C5DA22 /* AllActivitiesListViewModel.swift */,
-				89883CE32E75F88500C5DA22 /* PetProfileListViewModel.swift */,
-				89883CE42E75F88500C5DA22 /* AddPetActivityViewModel.swift */,
-				89883CE52E75F88500C5DA22 /* PetProfileDetailViewModel.swift */,
-				89883CE62E75F88500C5DA22 /* HouseholdListViewModel.swift */,
-				89883CE72E75F88500C5DA22 /* CreateHouseholdViewModel.swift */,
-				89883CE82E75F88500C5DA22 /* EditPetProfileViewModel.swift */,
-				89883CE92E75F88500C5DA22 /* AddPetProfileViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		89883CEE2E75F88500C5DA22 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				89883CEF2E75F88500C5DA22 /* PetActivity.swift */,
-				89883CF02E75F88500C5DA22 /* Darent.swift */,
-				89883CF12E75F88500C5DA22 /* PetProfile.swift */,
-				89883CF22E75F88500C5DA22 /* Household.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		89883CF32E75F88500C5DA22 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				89883CF42E75F88500C5DA22 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		89883CF52E75F88500C5DA22 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				89883CF62E75F88500C5DA22 /* PetProfileDetailView.swift */,
-				89883CF72E75F88500C5DA22 /* AllActivitiesListView.swift */,
-				89883CF82E75F88500C5DA22 /* AddPetProfileView.swift */,
-				89883CF92E75F88500C5DA22 /* AddPetActivityView.swift */,
-				89883CFA2E75F88500C5DA22 /* HouseholdViews */,
-				89883CFD2E75F88500C5DA22 /* EditPetProfileView.swift */,
-				89883CFE2E75F88500C5DA22 /* DarentProfileView.swift */,
-				89883CFF2E75F88500C5DA22 /* PetProfileListView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		89883CFA2E75F88500C5DA22 /* HouseholdViews */ = {
-			isa = PBXGroup;
-			children = (
-				89883CFB2E75F88500C5DA22 /* HouseholdListView.swift */,
-				89883CFC2E75F88500C5DA22 /* CreateHouseholdView.swift */,
-			);
-			path = HouseholdViews;
-			sourceTree = "<group>";
-		};
-		89883D002E75F88500C5DA22 /* PetActivityTracker */ = {
-			isa = PBXGroup;
-			children = (
-				89883D012E75F88500C5DA22 /* ViewModels */,
-				89883D0A2E75F88500C5DA22 /* PetActivityTrackerApp.swift */,
-				89883D0B2E75F88500C5DA22 /* Assets.xcassets */,
-				89883D0C2E75F88500C5DA22 /* Models */,
-				89883D112E75F88500C5DA22 /* Preview Content */,
-				89883D132E75F88500C5DA22 /* Views */,
-				89883D1E2E75F88500C5DA22 /* ContentView.swift */,
-				89883D1F2E75F88500C5DA22 /* Services */,
-			);
-			path = PetActivityTracker;
-			sourceTree = "<group>";
-		};
-		89883D012E75F88500C5DA22 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				89883D022E75F88500C5DA22 /* AllActivitiesListViewModel.swift */,
-				89883D032E75F88500C5DA22 /* PetProfileListViewModel.swift */,
-				89883D042E75F88500C5DA22 /* AddPetActivityViewModel.swift */,
-				89883D052E75F88500C5DA22 /* PetProfileDetailViewModel.swift */,
-				89883D062E75F88500C5DA22 /* HouseholdListViewModel.swift */,
-				89883D072E75F88500C5DA22 /* CreateHouseholdViewModel.swift */,
-				89883D082E75F88500C5DA22 /* EditPetProfileViewModel.swift */,
-				89883D092E75F88500C5DA22 /* AddPetProfileViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		89883D0C2E75F88500C5DA22 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				89883D0D2E75F88500C5DA22 /* PetActivity.swift */,
-				89883D0E2E75F88500C5DA22 /* Darent.swift */,
-				89883D0F2E75F88500C5DA22 /* PetProfile.swift */,
-				89883D102E75F88500C5DA22 /* Household.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		89883D112E75F88500C5DA22 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				89883D122E75F88500C5DA22 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		89883D132E75F88500C5DA22 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				89883D142E75F88500C5DA22 /* PetProfileDetailView.swift */,
-				89883D152E75F88500C5DA22 /* AllActivitiesListView.swift */,
-				89883D162E75F88500C5DA22 /* AddPetProfileView.swift */,
-				89883D172E75F88500C5DA22 /* AddPetActivityView.swift */,
-				89883D182E75F88500C5DA22 /* HouseholdViews */,
-				89883D1B2E75F88500C5DA22 /* EditPetProfileView.swift */,
-				89883D1C2E75F88500C5DA22 /* DarentProfileView.swift */,
-				89883D1D2E75F88500C5DA22 /* PetProfileListView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		89883D182E75F88500C5DA22 /* HouseholdViews */ = {
-			isa = PBXGroup;
-			children = (
-				89883D192E75F88500C5DA22 /* HouseholdListView.swift */,
-				89883D1A2E75F88500C5DA22 /* CreateHouseholdView.swift */,
-			);
-			path = HouseholdViews;
-			sourceTree = "<group>";
-		};
-		89883D1F2E75F88500C5DA22 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-				89883D202E75F88500C5DA22 /* FirebaseServiceProtocol.swift */,
-				89883D212E75F88500C5DA22 /* FirestoreRepository.swift */,
-				89883D222E75F88500C5DA22 /* GoogleSignInService.swift */,
-				89883D232E75F88500C5DA22 /* FirebaseService.swift */,
-			);
-			path = Services;
-			sourceTree = "<group>";
-		};
-		89883D252E75F88500C5DA22 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-				89883D262E75F88500C5DA22 /* FirebaseServiceProtocol.swift */,
-				89883D272E75F88500C5DA22 /* FirestoreRepository.swift */,
-				89883D282E75F88500C5DA22 /* GoogleSignInService.swift */,
-				89883D292E75F88500C5DA22 /* FirebaseService.swift */,
-			);
-			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -481,6 +263,7 @@
 				890F2A362E7558AA00A2607B /* FirebaseVertexAI-Preview */,
 				890F2A392E7559E400A2607B /* GoogleSignIn */,
 				890F2A3B2E7559E400A2607B /* GoogleSignInSwift */,
+				484F2C492F17657200281C6A /* FirebaseStorage */,
 			);
 			productName = DarentsApp;
 			productReference = 8952AB902E161AAE0087107D /* DarentsApp.app */;
@@ -574,12 +357,19 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8952AB9B2E161AB10087107D /* Preview Assets.xcassets in Resources */,
-				89883D5E2E75F88600C5DA22 /* Preview Assets.xcassets in Resources */,
-				89883D462E75F88600C5DA22 /* Preview Assets.xcassets in Resources */,
-				89883D592E75F88600C5DA22 /* Assets.xcassets in Resources */,
-				89883D402E75F88600C5DA22 /* Assets.xcassets in Resources */,
-				890F2A272E754CBC00A2607B /* GoogleService-Info.plist in Resources */,
+				484F2C712F1C5EB900281C6A /* FIXES_SUMMARY.md in Resources */,
+				484F2C4C2F19FB0300281C6A /* FIREBASE_STORAGE_RULES.txt in Resources */,
+				484F2C732F1C671100281C6A /* DEBUGGING_LIKES_COMMENTS.md in Resources */,
+				48BEDC132EFA3F05001060AC /* Assets.xcassets in Resources */,
+				48BEDC112EFA3E9F001060AC /* GoogleService-Info.plist in Resources */,
+				6F146B3DA86868281A341C71 /* Quicksand-Regular.ttf in Resources */,
+				8FF16A59F4B13969916BAF84 /* Quicksand-Medium.ttf in Resources */,
+				6C1741B895C4B59C7E7F6F0A /* Quicksand-SemiBold.ttf in Resources */,
+				E1535B11009A8AAEA1AFE87C /* Quicksand-Bold.ttf in Resources */,
+				484F2C012F13770600281C6A /* FIRESTORE_RULES.txt in Resources */,
+				484F2BF12F136E8A00281C6A /* FIREBASE_SETUP.md in Resources */,
+				484F2C752F1C68A300281C6A /* FIX_LIKES_COMMENTS_NOW.md in Resources */,
+				484F2C032F13774000281C6A /* ARCHITECTURE_DIAGRAM.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -604,70 +394,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				89883D572E75F88600C5DA22 /* AddPetProfileViewModel.swift in Sources */,
-				89883D5D2E75F88600C5DA22 /* Household.swift in Sources */,
-				89883D5B2E75F88600C5DA22 /* Darent.swift in Sources */,
-				890F2A202E75469500A2607B /* FeedView.swift in Sources */,
-				89883D3C2E75F88600C5DA22 /* CreateHouseholdViewModel.swift in Sources */,
-				89883D702E75F88600C5DA22 /* GoogleSignInService.swift in Sources */,
-				89883D452E75F88600C5DA22 /* Household.swift in Sources */,
-				89883D652E75F88600C5DA22 /* EditPetProfileView.swift in Sources */,
-				89883D412E75F88600C5DA22 /* Darent.xcdatamodeld in Sources */,
-				89883D442E75F88600C5DA22 /* PetProfile.swift in Sources */,
-				89883D492E75F88600C5DA22 /* AddPetProfileView.swift in Sources */,
-				89883D4A2E75F88600C5DA22 /* AddPetActivityView.swift in Sources */,
-				89883D4C2E75F88600C5DA22 /* CreateHouseholdView.swift in Sources */,
-				8952ABC02E163C450087107D /* PetProfileView.swift in Sources */,
-				8952ABBE2E1635040087107D /* SettingsView.swift in Sources */,
 				890F2A242E7546E300A2607B /* FirebaseManager.swift in Sources */,
-				89883D562E75F88600C5DA22 /* EditPetProfileViewModel.swift in Sources */,
-				89883D642E75F88600C5DA22 /* CreateHouseholdView.swift in Sources */,
-				89883D4D2E75F88600C5DA22 /* EditPetProfileView.swift in Sources */,
-				89883D5A2E75F88600C5DA22 /* PetActivity.swift in Sources */,
-				89883D6F2E75F88600C5DA22 /* FirestoreRepository.swift in Sources */,
-				89883D692E75F88600C5DA22 /* FirebaseServiceProtocol.swift in Sources */,
-				89883D4E2E75F88600C5DA22 /* DarentProfileView.swift in Sources */,
-				89883D3F2E75F88600C5DA22 /* PetActivityTrackerApp.swift in Sources */,
-				89883D712E75F88600C5DA22 /* FirebaseService.swift in Sources */,
-				89883D372E75F88600C5DA22 /* AllActivitiesListViewModel.swift in Sources */,
-				89883D532E75F88600C5DA22 /* PetProfileDetailViewModel.swift in Sources */,
-				89883D3A2E75F88600C5DA22 /* PetProfileDetailViewModel.swift in Sources */,
-				89883D582E75F88600C5DA22 /* PetActivityTrackerApp.swift in Sources */,
-				89883D612E75F88600C5DA22 /* AddPetProfileView.swift in Sources */,
-				8952AB962E161AAE0087107D /* ContentView.swift in Sources */,
-				89883D3E2E75F88600C5DA22 /* AddPetProfileViewModel.swift in Sources */,
-				89883D3D2E75F88600C5DA22 /* EditPetProfileViewModel.swift in Sources */,
-				89883D6B2E75F88600C5DA22 /* GoogleSignInService.swift in Sources */,
-				89883D5F2E75F88600C5DA22 /* PetProfileDetailView.swift in Sources */,
-				89883D542E75F88600C5DA22 /* HouseholdListViewModel.swift in Sources */,
-				89883D6D2E75F88600C5DA22 /* ContentView.swift in Sources */,
-				8952ABC22E16578E0087107D /* OnboardingView.swift in Sources */,
-				89883D6A2E75F88600C5DA22 /* FirestoreRepository.swift in Sources */,
-				89883D602E75F88600C5DA22 /* AllActivitiesListView.swift in Sources */,
-				89883D4B2E75F88600C5DA22 /* HouseholdListView.swift in Sources */,
-				89883D3B2E75F88600C5DA22 /* HouseholdListViewModel.swift in Sources */,
-				89883D392E75F88600C5DA22 /* AddPetActivityViewModel.swift in Sources */,
-				89883D682E75F88600C5DA22 /* ContentView.swift in Sources */,
-				89883D6C2E75F88600C5DA22 /* FirebaseService.swift in Sources */,
-				89883D522E75F88600C5DA22 /* AddPetActivityViewModel.swift in Sources */,
-				89883D422E75F88600C5DA22 /* PetActivity.swift in Sources */,
-				89883D4F2E75F88600C5DA22 /* PetProfileListView.swift in Sources */,
-				8952AB942E161AAE0087107D /* DarentsApp.swift in Sources */,
-				89883D6E2E75F88600C5DA22 /* FirebaseServiceProtocol.swift in Sources */,
-				89883D622E75F88600C5DA22 /* AddPetActivityView.swift in Sources */,
-				89883D5C2E75F88600C5DA22 /* PetProfile.swift in Sources */,
-				890F2A222E7546C000A2607B /* AuthView.swift in Sources */,
-				89883D672E75F88600C5DA22 /* PetProfileListView.swift in Sources */,
-				89883D512E75F88600C5DA22 /* PetProfileListViewModel.swift in Sources */,
-				89883D502E75F88600C5DA22 /* AllActivitiesListViewModel.swift in Sources */,
-				89883D662E75F88600C5DA22 /* DarentProfileView.swift in Sources */,
-				89883D482E75F88600C5DA22 /* AllActivitiesListView.swift in Sources */,
-				89883D472E75F88600C5DA22 /* PetProfileDetailView.swift in Sources */,
-				89883D432E75F88600C5DA22 /* Darent.swift in Sources */,
-				89883D382E75F88600C5DA22 /* PetProfileListViewModel.swift in Sources */,
-				8952ABC42E17AF440087107D /* ActivityView.swift in Sources */,
-				89883D632E75F88600C5DA22 /* HouseholdListView.swift in Sources */,
-				89883D552E75F88600C5DA22 /* CreateHouseholdViewModel.swift in Sources */,
+				484F2BE92F136A7100281C6A /* AppleSignInDelegate.swift in Sources */,
+				484F2BEF2F136B5A00281C6A /* ContentView.swift in Sources */,
+				D14439B61A117A092F7DB7D8 /* DataLayer.swift in Sources */,
+				484F2C1B2F13933F00281C6A /* FeedPost.swift in Sources */,
+				484F2BE72F136A6900281C6A /* Models.swift in Sources */,
+				484F2C432F1763C100281C6A /* SocialFeedFeatures.swift in Sources */,
+				484F2BF52F1375C200281C6A /* ProfileManagementView.swift in Sources */,
+				484F2C1D2F13934A00281C6A /* PostComposerView.swift in Sources */,
+				484F2C772F1C754F00281C6A /* PetsManagementView_New.swift in Sources */,
+				484F2C3F2F17637400281C6A /* FirebaseManager+Storage.swift in Sources */,
+				484F2BF72F13760B00281C6A /* HouseholdDetailView.swift in Sources */,
+				484F2C6D2F1C58D400281C6A /* SocialFeedView 2.swift in Sources */,
+				484F2BEB2F136A9200281C6A /* TrackingView.swift in Sources */,
+				484F2BED2F136B3C00281C6A /* DarentsApp.swift in Sources */,
+				484F2C792F1C9FE200281C6A /* DarentsToast.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -676,6 +418,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8952ABA52E161AB10087107D /* DarentsAppTests.swift in Sources */,
+				B5190363C16F94EC02247223 /* DataLayerTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1002,8 +745,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
 			requirement = {
-				kind = versionRange;
-				maximumVersion = 11.0.0;
+				kind = upToNextMajorVersion;
 				minimumVersion = 10.0.0;
 			};
 		};
@@ -1019,6 +761,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		484F2C492F17657200281C6A /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 890F2A292E7558AA00A2607B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
 		890F2A2A2E7558AA00A2607B /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 890F2A292E7558AA00A2607B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -1065,19 +812,6 @@
 			productName = GoogleSignInSwift;
 		};
 /* End XCSwiftPackageProductDependency section */
-
-/* Begin XCVersionGroup section */
-		89883CEC2E75F88500C5DA22 /* Darent.xcdatamodeld */ = {
-			isa = XCVersionGroup;
-			children = (
-				89883CED2E75F88500C5DA22 /* Darent.xcdatamodel */,
-			);
-			currentVersion = 89883CED2E75F88500C5DA22 /* Darent.xcdatamodel */;
-			path = Darent.xcdatamodeld;
-			sourceTree = "<group>";
-			versionGroupType = wrapper.xcdatamodel;
-		};
-/* End XCVersionGroup section */
 	};
 	rootObject = 8952AB882E161AAE0087107D /* Project object */;
 }

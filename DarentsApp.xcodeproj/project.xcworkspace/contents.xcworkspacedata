@@ -4,4 +4,52 @@
    <FileRef
       location = "self:">
    </FileRef>
+   <FileRef
+      location = "group:HouseholdViewModel.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdManagementView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdViews.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_SYSTEM_GUIDE.md">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdMigrationHelper.swift">
+   </FileRef>
+   <FileRef
+      location = "group:MigrationView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_QUICKSTART.md">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdSettingsView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_IMPLEMENTATION_SUMMARY.md">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdManager.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HouseholdSetupView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_SYSTEM_README.md">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_SYSTEM_SUMMARY.md">
+   </FileRef>
+   <FileRef
+      location = "group:HOUSEHOLD_QUICKSTART 2.md">
+   </FileRef>
+   <FileRef
+      location = "group:ARCHITECTURE_DIAGRAMS.md">
+   </FileRef>
+   <FileRef
+      location = "group:FIREBASE_VERIFICATION_GUIDE.md">
+   </FileRef>
 </Workspace>
